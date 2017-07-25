@@ -17,3 +17,6 @@ Componentes necesarios:
 ![](https://lh6.googleusercontent.com/ctnKTuVE4rJJhkJ4FnjkbwYkRvZ09eFBQy9VYhNm17actLT9viPn3BWN6RWSnVyydnv1I7YSdFupESBJ7isHGeCkykM61Y4M9TVq=w1920-h913)
 1. Conectar Arduino al puerto USB.
 ![](https://lh4.googleusercontent.com/-VPArzuwc0yICZU7b7waHGWqVRKi-4r7JkvG59HD99fysW896H7PZyMR-lLvnQ5gDFFmMa_waYmnVntdtmryYl9wmFSQbLoAu3H9=w1920-h913)
+1. Coloca los sensores de humedad del sustrato en la tierra.
+![](https://lh4.googleusercontent.com/-VPArzuwc0yICZU7b7waHGWqVRKi-4r7JkvG59HD99fysW896H7PZyMR-lLvnQ5gDFFmMa_waYmnVntdtmryYl9wmFSQbLoAu3H9=w1920-h913)
+1. Coloca las mangueras de riego conectadas a las electroválvulas.
