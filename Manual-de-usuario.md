@@ -10,5 +10,6 @@ Componentes necesarios:
 
 1. Conectar sensor DHT22 y sensor de humedad del sustrato a las entradas DHT22 y MOIST de OpenGarden.
 ![DHT22](https://lh6.googleusercontent.com/9A3i52Ha0b2-akjW07O7K1YoiSn61tQMd9nhiuCa3PJMBAIq0QYasoD7RWTNIhfbwoBVcLpO5Ng9Fd6k-gHpyudU5oj6BmZwkQKU=w1920-h913)
-1. Conectar sensor de humedad del sustrato extra a salida digital D2 del Arduino.
+1. Conectar sensor de humedad del sustrato extra al Arduino.
 ![](https://lh6.googleusercontent.com/m-URfE_ox4RnpVpYgAkFC-RXWiOZe2F_xmqUDgh_BLR4txqhKcaFJcBCpyRql3VBZF8CMvIEQ_eoBNnYjcB23UrC2y3KGT7aZf16=w1920-h913)
+https://lh6.googleusercontent.com/5Svq1RfxsW0SEQXWIes5MCSx6Fc_OKAnC5F6lyvLMbtvVlNR4OcwUUYWsRaVPAjl0z9x_QQdi329T2k7IpntNvChnyIpIfUe1GBp=w1920-h913
