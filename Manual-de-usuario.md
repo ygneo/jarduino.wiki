@@ -13,3 +13,5 @@ Componentes necesarios:
 1. Conectar sensor de humedad del sustrato extra al Arduino.
 ![](https://lh6.googleusercontent.com/m-URfE_ox4RnpVpYgAkFC-RXWiOZe2F_xmqUDgh_BLR4txqhKcaFJcBCpyRql3VBZF8CMvIEQ_eoBNnYjcB23UrC2y3KGT7aZf16=w1920-h913)
 ![](https://lh6.googleusercontent.com/5Svq1RfxsW0SEQXWIes5MCSx6Fc_OKAnC5F6lyvLMbtvVlNR4OcwUUYWsRaVPAjl0z9x_QQdi329T2k7IpntNvChnyIpIfUe1GBp=w1920-h913)
+1. Conectar electroválvulas a entradas Electrovalve/Motors del Arduino.
+![](https://lh6.googleusercontent.com/ctnKTuVE4rJJhkJ4FnjkbwYkRvZ09eFBQy9VYhNm17actLT9viPn3BWN6RWSnVyydnv1I7YSdFupESBJ7isHGeCkykM61Y4M9TVq=w1920-h913)
