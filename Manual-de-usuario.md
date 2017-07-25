@@ -9,4 +9,4 @@ Componentes necesarios:
 - Electroválvuas de 12V compatibles con OpenGarden [Electrovalve for OpenGarden](https://www.cooking-hacks.com/electro-valve-for-open-garden)
 
 1. Conectar sensor DHT22 y sensor de humedad del sustrato a las entradas DHT22 y MOIST de OpenGarden.
-![](https://drive.google.com/open?id=0B_9ZQJNS29bSMlNRM2tjajcySjB5d1NmY1VZenhYYV9sRHI4)
+![DHT22](https://drive.google.com/open?id=0B_9ZQJNS29bSMlNRM2tjajcySjB5d1NmY1VZenhYYV9sRHI4)
